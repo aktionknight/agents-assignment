@@ -2,6 +2,8 @@
 
 ## Overview
 
+(important : submission logs for the test is in test_interruption_filter; API keys were needed to test the TTS and LLM features so the current commit only logged simulated interrupts. logical changes are in the Voice directory of agents, no changes made to the low level kernel. 11 of 12 cases were passed.)
+
 This document details all changes made to the **Interruption Filter** module to support **passive acknowledgements** (filler words like "yeah", "ok", "hmm") and **active interruptions** (commands like "wait", "stop", "no").
 
 The enhancement implements a context-aware filtering system that distinguishes between user utterances while the agent is speaking, preventing false interruptions caused by simple acknowledgements while still respecting genuine interruption commands.
